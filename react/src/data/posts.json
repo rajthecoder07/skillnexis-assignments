@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding React Components",
+    "description": "A beginner-friendly guide to reusable React components. Learn how to break your UI into small, manageable, and testable pieces that can be composed into complex applications.",
+    "category": "React",
+    "author": "Ayush Gupta",
+    "date": "July 2026",
+    "image": "placeholder",
+    "readTime": "5 min"
+  },
+  {
+    "id": 2,
+    "title": "Mastering useState and useEffect Hooks",
+    "description": "Deep dive into React's two most essential hooks. Understand state management and side effects with practical examples you can use immediately in your projects.",
+    "category": "React",
+    "author": "Ayush Gupta",
+    "date": "July 2026",
+    "image": "placeholder",
+    "readTime": "8 min"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript ES6+ Features Every Developer Should Know",
+    "description": "Explore modern JavaScript features including arrow functions, destructuring, spread operators, optional chaining, and nullish coalescing that make your code cleaner and more expressive.",
+    "category": "JavaScript",
+    "author": "Ayush Gupta",
+    "date": "June 2026",
+    "image": "placeholder",
+    "readTime": "7 min"
+  },
+  {
+    "id": 4,
+    "title": "CSS Grid vs Flexbox: When to Use Which",
+    "description": "A practical comparison of CSS Grid and Flexbox. Learn the strengths of each layout system and how to choose the right tool for your specific layout challenges.",
+    "category": "CSS",
+    "author": "Ayush Gupta",
+    "date": "June 2026",
+    "image": "placeholder",
+    "readTime": "6 min"
+  },
+  {
+    "id": 5,
+    "title": "HTML5 Semantic Elements Explained",
+    "description": "Why semantic HTML matters for accessibility and SEO. Learn how to properly use header, nav, main, article, section, aside, and footer elements to create meaningful page structure.",
+    "category": "HTML",
+    "author": "Ayush Gupta",
+    "date": "May 2026",
+    "image": "placeholder",
+    "readTime": "4 min"
+  },
+  {
+    "id": 6,
+    "title": "Building Responsive Layouts with CSS",
+    "description": "Master responsive web design using media queries, fluid grids, and flexible images. Build layouts that look stunning across all screen sizes from mobile to ultra-wide displays.",
+    "category": "CSS",
+    "author": "Ayush Gupta",
+    "date": "May 2026",
+    "image": "placeholder",
+    "readTime": "9 min"
+  },
+  {
+    "id": 7,
+    "title": "React Props and Component Communication",
+    "description": "Learn how to pass data between parent and child components using props. Understand prop types, default props, and best practices for component APIs in React applications.",
+    "category": "React",
+    "author": "Ayush Gupta",
+    "date": "July 2026",
+    "image": "placeholder",
+    "readTime": "6 min"
+  },
+  {
+    "id": 8,
+    "title": "Introduction to Frontend Development in 2026",
+    "description": "A comprehensive overview of the modern frontend ecosystem. Explore the tools, frameworks, and best practices that define professional web development in the current landscape.",
+    "category": "Frontend",
+    "author": "Ayush Gupta",
+    "date": "July 2026",
+    "image": "placeholder",
+    "readTime": "10 min"
+  },
+  {
+    "id": 9,
+    "title": "UI Design Principles for Developers",
+    "description": "You don't need to be a designer to create beautiful UIs. Discover core design principles—spacing, typography, color theory, and visual hierarchy—that every frontend developer should master.",
+    "category": "UI Design",
+    "author": "Ayush Gupta",
+    "date": "June 2026",
+    "image": "placeholder",
+    "readTime": "7 min"
+  },
+  {
+    "id": 10,
+    "title": "Async JavaScript: Promises, Async/Await",
+    "description": "Master asynchronous JavaScript programming patterns. Learn how Promises work under the hood and how async/await syntax makes asynchronous code readable and maintainable.",
+    "category": "JavaScript",
+    "author": "Ayush Gupta",
+    "date": "May 2026",
+    "image": "placeholder",
+    "readTime": "8 min"
+  },
+  {
+    "id": 11,
+    "title": "Glassmorphism UI Design Trend",
+    "description": "Glassmorphism is taking the design world by storm. Learn how to implement the frosted glass effect using CSS backdrop-filter, transparency, and border techniques for stunning modern UIs.",
+    "category": "UI Design",
+    "author": "Ayush Gupta",
+    "date": "July 2026",
+    "image": "placeholder",
+    "readTime": "5 min"
+  },
+  {
+    "id": 12,
+    "title": "Web Development Best Practices in 2026",
+    "description": "Stay ahead of the curve with the latest web development best practices. Covering performance optimization, accessibility, security, and modern tooling for building production-grade apps.",
+    "category": "Web Development",
+    "author": "Ayush Gupta",
+    "date": "July 2026",
+    "image": "placeholder",
+    "readTime": "11 min"
+  },
+  {
+    "id": 13,
+    "title": "React Context API for State Management",
+    "description": "Avoid prop drilling with React's built-in Context API. Learn how to create, provide, and consume context across your component tree for global state without third-party libraries.",
+    "category": "React",
+    "author": "Ayush Gupta",
+    "date": "June 2026",
+    "image": "placeholder",
+    "readTime": "9 min"
+  },
+  {
+    "id": 14,
+    "title": "CSS Animations and Transitions",
+    "description": "Bring your web pages to life with smooth CSS animations and transitions. Learn keyframes, timing functions, and performance tips for creating buttery-smooth micro-interactions.",
+    "category": "CSS",
+    "author": "Ayush Gupta",
+    "date": "June 2026",
+    "image": "placeholder",
+    "readTime": "6 min"
+  },
+  {
+    "id": 15,
+    "title": "JavaScript Array Methods Mastery",
+    "description": "From map and filter to reduce and flatMap—master JavaScript's powerful array methods. Practical examples showing how functional programming patterns make data manipulation elegant.",
+    "category": "JavaScript",
+    "author": "Ayush Gupta",
+    "date": "May 2026",
+    "image": "placeholder",
+    "readTime": "7 min"
+  }
+]

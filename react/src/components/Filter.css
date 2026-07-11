@@ -1,0 +1,124 @@
+/* ============================================
+   Filter.css — Category Filter Styles
+   React Blog UI | Ayush Gupta
+   ============================================ */
+
+/* ── Filter Section ── */
+.filter {
+  padding: var(--space-xl) 0 var(--space-md);
+}
+
+.filter__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+/* ── Section Label ── */
+.filter__label {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: var(--space-md);
+}
+
+/* ── Buttons Track ── */
+.filter__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+/* ── Individual Filter Button ── */
+.filter__btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 0.45rem var(--space-md);
+  border-radius: var(--radius-full);
+  font-family: var(--font);
+  font-size: var(--font-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: 2px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+/* Ripple pseudo-element */
+.filter__btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-primary);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  z-index: 0;
+}
+
+.filter__btn:hover {
+  border-color: var(--primary-light);
+  color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ── Active State ── */
+.filter__btn.active {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: var(--shadow-blue);
+  transform: translateY(-2px);
+}
+
+.filter__btn.active:hover {
+  box-shadow: 0 12px 36px rgba(37, 99, 235, 0.4);
+}
+
+/* ── Post count badge inside button ── */
+.filter__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.2);
+  color: inherit;
+  transition: all var(--transition-base);
+}
+
+.filter__btn:not(.active) .filter__count {
+  background: var(--border-light);
+  color: var(--text-muted);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .filter__buttons {
+    gap: var(--space-xs);
+  }
+
+  .filter__btn {
+    font-size: var(--font-xs);
+    padding: 0.35rem 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter__container {
+    padding: 0 var(--space-md);
+  }
+}

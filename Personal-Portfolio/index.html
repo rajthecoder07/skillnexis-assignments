@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- ============================================================
+       META TAGS & SEO
+  ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rituraj Verma – BCA AI & DS Student | Aspiring MERN Stack Developer. Explore my portfolio showcasing projects, skills, education and contact information." />
+  <meta name="keywords" content="Rituraj Verma, portfolio, MERN stack developer, BCA student, frontend developer, web developer, React, Node.js, JavaScript" />
+  <meta name="author" content="Rituraj Verma" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rituraj Verma | Developer Portfolio" />
+  <meta property="og:description" content="Rituraj Verma – BCA AI & DS Student | Aspiring MERN Stack Developer" />
+
+  <title>Rituraj Verma | Developer Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+  ============================================================ -->
+  <header id="header" class="header" role="banner">
+    <nav class="navbar container" aria-label="Main Navigation">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Rituraj Verma - Home">
+        <span class="logo-icon">RV</span>
+        <span class="logo-text">Portfolio</span>
+      </a>
+
+      <!-- Hamburger toggle for mobile -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home"      class="nav-link" aria-label="Home section">Home</a></li>
+        <li><a href="#about"     class="nav-link" aria-label="About section">About</a></li>
+        <li><a href="#education" class="nav-link" aria-label="Education section">Education</a></li>
+        <li><a href="#skills"    class="nav-link" aria-label="Skills section">Skills</a></li>
+        <li><a href="#projects"  class="nav-link" aria-label="Projects section">Projects</a></li>
+        <li><a href="#contact"   class="nav-link" aria-label="Contact section">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+  <!-- END NAVIGATION -->
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section id="home" class="hero section" aria-label="Hero Section">
+
+      <!-- Decorative background shapes -->
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+
+      <div class="container hero-container">
+
+        <!-- Left: Text Content -->
+        <div class="hero-content">
+          <p class="hero-greeting animate-fade-up">👋 Hello, I'm</p>
+          <h1 class="hero-name animate-fade-up delay-1">Rituraj Verma</h1>
+
+          <div class="hero-subtitle animate-fade-up delay-2">
+            <span class="subtitle-badge">BCA (AI &amp; DS) Student</span>
+            <span class="subtitle-divider">•</span>
+            <span class="subtitle-badge">Aspiring MERN Stack Developer</span>
+          </div>
+
+          <p class="hero-description animate-fade-up delay-3">
+            I am a passionate BCA AI &amp; DS student who enjoys creating modern responsive websites
+            and web applications. I continuously improve my skills in HTML, CSS, JavaScript, React and
+            MERN Stack Development while solving real-world problems through clean and efficient code.
+          </p>
+
+          <!-- Call to Action Buttons -->
+          <div class="hero-buttons animate-fade-up delay-4">
+            <a href="#" class="btn btn-primary" aria-label="Download Resume">
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline" aria-label="Contact Me">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              Contact Me
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-social animate-fade-up delay-5" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter Profile">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <!-- END Left -->
+
+        <!-- Right: Profile Image -->
+        <div class="hero-image-wrapper animate-slide-left">
+          <div class="hero-image-container">
+            <div class="image-glow" aria-hidden="true"></div>
+            <img
+              src="assets/images/profile.jpg"
+              alt="Rituraj Verma - Developer Profile Photo"
+              class="hero-profile-img"
+              loading="eager"
+            />
+            <!-- Floating badges -->
+            <div class="floating-badge badge-top" aria-hidden="true">
+              <i class="fa-solid fa-code"></i> &nbsp;MERN Stack
+            </div>
+            <div class="floating-badge badge-bottom" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i> &nbsp;BCA AI &amp; DS
+            </div>
+          </div>
+        </div>
+        <!-- END Right -->
+
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </a>
+
+    </section>
+    <!-- END HERO -->
+
+
+    <!-- ============================================================
+         ABOUT ME SECTION
+    ============================================================ -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-tag">Get To Know Me</p>
+          <h2 id="about-heading" class="section-title">About <span class="highlight">Me</span></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="about-grid">
+
+          <!-- Left: Image -->
+          <div class="about-image-wrapper">
+            <div class="about-image-frame">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Rituraj Verma - About Me Photo"
+                class="about-profile-img"
+                loading="lazy"
+              />
+              <!-- Decorative elements -->
+              <div class="about-img-decor decor-1" aria-hidden="true"></div>
+              <div class="about-img-decor decor-2" aria-hidden="true"></div>
+              <div class="about-experience-badge" aria-hidden="true">
+                <span class="exp-number">1+</span>
+                <span class="exp-label">Year of<br/>Learning</span>
+              </div>
+            </div>
+          </div>
+          <!-- END Left -->
+
+          <!-- Right: Content -->
+          <div class="about-content">
+            <h3 class="about-subtitle">Who Am I?</h3>
+            <p class="about-paragraph">
+              I'm <strong>Rituraj Verma</strong>, a dedicated BCA (Artificial Intelligence &amp; Data Science) student
+              at <strong>Graphic Era Hill University</strong>. My journey in technology is fueled by a deep passion
+              for <strong>Frontend Development</strong> and an ever-growing curiosity for building full-stack
+              web applications through the <strong>MERN Stack</strong>.
+            </p>
+            <p class="about-paragraph">
+              I thrive on solving real-world problems through clean, efficient code and believe in
+              <strong>continuous learning</strong> as the cornerstone of growth. Whether it's crafting pixel-perfect
+              responsive designs or architecting robust backend APIs, I approach every challenge with enthusiasm
+              and a problem-solving mindset.
+            </p>
+            <p class="about-paragraph">
+              My journey includes hands-on experience in <strong>React</strong>, <strong>Node.js</strong>,
+              <strong>MongoDB</strong>, and several programming languages. I value <strong>teamwork</strong>,
+              open collaboration, and delivering solutions that genuinely make an impact. My career goal is to
+              become a skilled full-stack developer contributing to innovative products that shape the future
+              of technology.
+            </p>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid" role="list" aria-label="Key Statistics">
+              <article class="stat-card" role="listitem">
+                <span class="stat-number" aria-label="10 plus projects completed">10+</span>
+                <span class="stat-label">Projects<br/>Completed</span>
+              </article>
+              <article class="stat-card" role="listitem">
+                <span class="stat-number" aria-label="12 plus technologies learned">12+</span>
+                <span class="stat-label">Technologies<br/>Learned</span>
+              </article>
+              <article class="stat-card" role="listitem">
+                <span class="stat-number" aria-label="1 internship">1</span>
+                <span class="stat-label">Internship<br/>Completed</span>
+              </article>
+              <article class="stat-card" role="listitem">
+                <span class="stat-number" aria-label="5 plus certifications">5+</span>
+                <span class="stat-label">Certifications<br/>Earned</span>
+              </article>
+            </div>
+
+          </div>
+          <!-- END Right -->
+
+        </div>
+
+      </div>
+    </section>
+    <!-- END ABOUT -->
+
+
+    <!-- ============================================================
+         EDUCATION SECTION
+    ============================================================ -->
+    <section id="education" class="education section" aria-labelledby="education-heading">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-tag">My Journey</p>
+          <h2 id="education-heading" class="section-title">Education &amp; <span class="highlight">Experience</span></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline" role="list">
+
+          <!-- Timeline Item 1: Class 10 -->
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-icon" aria-hidden="true">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3 class="timeline-title">Class 10 – Secondary Education</h3>
+                  <p class="timeline-institution">CBSE Board</p>
+                </div>
+                <span class="timeline-badge badge-complete">Completed</span>
+              </div>
+              <p class="timeline-description">
+                Successfully completed secondary school education under the Central Board of Secondary Education
+                (CBSE), building a strong academic foundation in Science, Mathematics and Computer Science.
+              </p>
+              <div class="timeline-meta">
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                  Completed Successfully
+                </span>
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                  CBSE Certified
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline Item 2: Class 12 -->
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-icon" aria-hidden="true">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3 class="timeline-title">Class 12 – Senior Secondary Education</h3>
+                  <p class="timeline-institution">CBSE Board</p>
+                </div>
+                <span class="timeline-badge badge-complete">Completed</span>
+              </div>
+              <p class="timeline-description">
+                Completed senior secondary education with a focus on Computer Science, Physics and Mathematics
+                under CBSE. Developed analytical skills and problem-solving abilities, laying the groundwork
+                for pursuing a career in technology.
+              </p>
+              <div class="timeline-meta">
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                  Completed Successfully
+                </span>
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                  CBSE Certified
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline Item 3: BCA -->
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-icon icon-active" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card card-active">
+              <div class="timeline-card-header">
+                <div>
+                  <h3 class="timeline-title">Bachelor of Computer Applications (AI &amp; DS)</h3>
+                  <p class="timeline-institution">Graphic Era Hill University</p>
+                </div>
+                <span class="timeline-badge badge-ongoing">Ongoing</span>
+              </div>
+              <p class="timeline-description">
+                Currently pursuing BCA specialised in Artificial Intelligence and Data Science at Graphic Era
+                Hill University. Gaining hands-on experience in Python, Machine Learning, Data Structures,
+                Algorithms, Web Development and MERN Stack technologies.
+              </p>
+              <div class="timeline-meta">
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-map-marker-alt" aria-hidden="true"></i>
+                  Graphic Era Hill University
+                </span>
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-spinner" aria-hidden="true"></i>
+                  Currently Pursuing
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline Item 4: MERN Internship -->
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-icon icon-active" aria-hidden="true">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="timeline-card card-active">
+              <div class="timeline-card-header">
+                <div>
+                  <h3 class="timeline-title">MERN Stack Development Internship</h3>
+                  <p class="timeline-institution">Industry Training Program</p>
+                </div>
+                <span class="timeline-badge badge-ongoing">Ongoing</span>
+              </div>
+              <p class="timeline-description">
+                Currently undergoing a comprehensive MERN Stack internship focused on building full-stack
+                web applications using MongoDB, Express.js, React and Node.js. Developing real-world
+                projects, understanding agile workflows and collaborating in a professional development environment.
+              </p>
+              <div class="timeline-meta">
+                <span class="timeline-meta-item">
+                  <i class="fa-brands fa-react" aria-hidden="true"></i>
+                  MERN Stack
+                </span>
+                <span class="timeline-meta-item">
+                  <i class="fa-solid fa-spinner" aria-hidden="true"></i>
+                  Currently Ongoing
+                </span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <!-- END Timeline -->
+
+      </div>
+    </section>
+    <!-- END EDUCATION -->
+
+
+    <!-- ============================================================
+         SKILLS SECTION
+    ============================================================ -->
+    <section id="skills" class="skills section" aria-labelledby="skills-heading">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-tag">What I Know</p>
+          <h2 id="skills-heading" class="section-title">Technical <span class="highlight">Skills</span></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <!-- Skills Categories Grid -->
+        <div class="skills-categories-grid">
+
+          <!-- Frontend -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true"><i class="fa-solid fa-palette"></i></div>
+              <h3 class="skill-cat-title">Frontend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency 90%">
+                  <div class="skill-fill" style="--fill-width: 90%; --fill-color: #e44d26;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency 85%">
+                  <div class="skill-fill" style="--fill-width: 85%; --fill-color: #264de4;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 75%">
+                  <div class="skill-fill" style="--fill-width: 75%; --fill-color: #f7df1e;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-react" aria-hidden="true"></i> React</span>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="React proficiency 70%">
+                  <div class="skill-fill" style="--fill-width: 70%; --fill-color: #61dafb;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true"><i class="fa-solid fa-server"></i></div>
+              <h3 class="skill-cat-title">Backend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-node-js" aria-hidden="true"></i> Node.js</span>
+                  <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Node.js proficiency 65%">
+                  <div class="skill-fill" style="--fill-width: 65%; --fill-color: #68a063;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Express.js</span>
+                  <span class="skill-percent">60%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="Express.js proficiency 60%">
+                  <div class="skill-fill" style="--fill-width: 60%; --fill-color: #2563EB;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-database" aria-hidden="true"></i> MongoDB</span>
+                  <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="MongoDB proficiency 65%">
+                  <div class="skill-fill" style="--fill-width: 65%; --fill-color: #4db33d;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Programming Languages -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+              <h3 class="skill-cat-title">Programming</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 75%">
+                  <div class="skill-fill" style="--fill-width: 75%; --fill-color: #3776ab;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-c" aria-hidden="true"></i> C / C++</span>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="C/C++ proficiency 70%">
+                  <div class="skill-fill" style="--fill-width: 70%; --fill-color: #00599c;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-java" aria-hidden="true"></i> Java</span>
+                  <span class="skill-percent">60%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="Java proficiency 60%">
+                  <div class="skill-fill" style="--fill-width: 60%; --fill-color: #f89820;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Others -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></div>
+              <h3 class="skill-cat-title">Tools &amp; Design</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git &amp; GitHub</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Git GitHub proficiency 80%">
+                  <div class="skill-fill" style="--fill-width: 80%; --fill-color: #f05032;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-table-cells" aria-hidden="true"></i> CSS Grid / Flexbox</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="CSS Grid Flexbox proficiency 85%">
+                  <div class="skill-fill" style="--fill-width: 85%; --fill-color: #38bdf8;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Responsive Design</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive Design proficiency 88%">
+                  <div class="skill-fill" style="--fill-width: 88%; --fill-color: #22c55e;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- END Skills Categories -->
+
+        <!-- Skill Badges Row -->
+        <div class="skill-badges-row" aria-label="All skills as badges">
+          <span class="skill-badge badge-html"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5</span>
+          <span class="skill-badge badge-css"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3</span>
+          <span class="skill-badge badge-js"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+          <span class="skill-badge badge-react"><i class="fa-brands fa-react" aria-hidden="true"></i> React</span>
+          <span class="skill-badge badge-node"><i class="fa-brands fa-node-js" aria-hidden="true"></i> Node.js</span>
+          <span class="skill-badge badge-mongo"><i class="fa-solid fa-database" aria-hidden="true"></i> MongoDB</span>
+          <span class="skill-badge badge-python"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+          <span class="skill-badge badge-git"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</span>
+          <span class="skill-badge badge-github"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+          <span class="skill-badge badge-vscode"><i class="fa-solid fa-code" aria-hidden="true"></i> VS Code</span>
+          <span class="skill-badge badge-java"><i class="fa-brands fa-java" aria-hidden="true"></i> Java</span>
+          <span class="skill-badge badge-cpp"><i class="fa-solid fa-c" aria-hidden="true"></i> C / C++</span>
+        </div>
+
+      </div>
+    </section>
+    <!-- END SKILLS -->
+
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+    <section id="projects" class="projects section" aria-labelledby="projects-heading">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-tag">My Work</p>
+          <h2 id="projects-heading" class="section-title">Featured <span class="highlight">Projects</span></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <!-- Project Card 1: Resume AI Builder -->
+          <article class="project-card">
+            <div class="project-image-wrapper">
+              <img
+                src="assets/images/project1.jpg"
+                alt="Resume AI Builder - AI-powered resume generator web application"
+                class="project-img"
+                loading="lazy"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <i class="fa-solid fa-eye"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="project-number" aria-hidden="true">01</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag tag-python">Python</span>
+                <span class="project-tag tag-ai">AI</span>
+              </div>
+              <h3 class="project-title">Resume AI Builder</h3>
+              <p class="project-description">
+                AI-powered resume builder that generates ATS-friendly resumes with a clean interface
+                and smart suggestions, helping job seekers stand out in competitive markets.
+              </p>
+              <div class="project-links">
+                <a href="#" class="btn-project btn-github" aria-label="View Resume AI Builder on GitHub">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="#" class="btn-project btn-live" aria-label="View Resume AI Builder live demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2: Recipe Website -->
+          <article class="project-card">
+            <div class="project-image-wrapper">
+              <img
+                src="assets/images/project2.jpg"
+                alt="Recipe Website - Modern responsive recipe browsing application"
+                class="project-img"
+                loading="lazy"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <i class="fa-solid fa-eye"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="project-number" aria-hidden="true">02</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag tag-react">React</span>
+              </div>
+              <h3 class="project-title">Recipe Website</h3>
+              <p class="project-description">
+                Modern responsive recipe website allowing users to browse, search and discover recipes
+                with a beautiful user interface, smooth filtering and delightful visual experience.
+              </p>
+              <div class="project-links">
+                <a href="#" class="btn-project btn-github" aria-label="View Recipe Website on GitHub">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="#" class="btn-project btn-live" aria-label="View Recipe Website live demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3: Personal Portfolio -->
+          <article class="project-card">
+            <div class="project-image-wrapper">
+              <img
+                src="assets/images/project3.jpg"
+                alt="Personal Portfolio - Responsive developer portfolio website"
+                class="project-img"
+                loading="lazy"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <i class="fa-solid fa-eye"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="project-number" aria-hidden="true">03</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag tag-responsive">Responsive</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio</h3>
+              <p class="project-description">
+                Responsive developer portfolio showcasing projects, education and technical skills.
+                Built with premium design principles, glassmorphism effects and smooth CSS animations.
+              </p>
+              <div class="project-links">
+                <a href="#" class="btn-project btn-github" aria-label="View Personal Portfolio on GitHub">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="#" class="btn-project btn-live" aria-label="View Personal Portfolio live demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <!-- END Projects Grid -->
+
+      </div>
+    </section>
+    <!-- END PROJECTS -->
+
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-tag">Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Contact <span class="highlight">Me</span></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Left: Info -->
+          <div class="contact-info">
+            <h3 class="contact-info-title">Let's Work Together</h3>
+            <p class="contact-info-text">
+              I'm currently open to new opportunities, collaborations and freelance projects.
+              Whether you have a question, project idea or just want to say hello – feel free to reach out!
+            </p>
+
+            <!-- Contact Details -->
+            <div class="contact-details" role="list">
+              <div class="contact-detail-item" role="listitem">
+                <div class="contact-icon-wrapper" aria-hidden="true">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-detail-text">
+                  <span class="contact-detail-label">Email</span>
+                  <a href="mailto:riturajv121@gmail.com" class="contact-detail-value">riturajv121@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-detail-item" role="listitem">
+                <div class="contact-icon-wrapper" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-detail-text">
+                  <span class="contact-detail-label">Phone</span>
+                  <span class="contact-detail-value">+91 XXXXXXXXXX</span>
+                </div>
+              </div>
+              <div class="contact-detail-item" role="listitem">
+                <div class="contact-icon-wrapper" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-detail-text">
+                  <span class="contact-detail-label">Location</span>
+                  <span class="contact-detail-value">India 🇮🇳</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-social" aria-label="Social media profiles">
+              <a href="#" class="contact-social-btn" aria-label="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="#" class="contact-social-btn" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="#" class="contact-social-btn" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+            </div>
+          </div>
+          <!-- END Left -->
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-wrapper">
+            <form class="contact-form" action="#" method="post" novalidate aria-label="Contact Form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Full Name</label>
+                  <div class="form-input-wrapper">
+                    <i class="fa-solid fa-user form-icon" aria-hidden="true"></i>
+                    <input
+                      type="text"
+                      id="contact-name"
+                      name="name"
+                      class="form-input"
+                      placeholder="Your full name"
+                      autocomplete="name"
+                    />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email Address</label>
+                  <div class="form-input-wrapper">
+                    <i class="fa-solid fa-envelope form-icon" aria-hidden="true"></i>
+                    <input
+                      type="email"
+                      id="contact-email"
+                      name="email"
+                      class="form-input"
+                      placeholder="your@email.com"
+                      autocomplete="email"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <div class="form-input-wrapper">
+                  <i class="fa-solid fa-tag form-icon" aria-hidden="true"></i>
+                  <input
+                    type="text"
+                    id="contact-subject"
+                    name="subject"
+                    class="form-input"
+                    placeholder="What's this about?"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <div class="form-textarea-wrapper">
+                  <i class="fa-solid fa-message form-icon form-textarea-icon" aria-hidden="true"></i>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    class="form-textarea"
+                    placeholder="Write your message here..."
+                    rows="5"
+                  ></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Send Message
+              </button>
+
+            </form>
+          </div>
+          <!-- END Right -->
+
+        </div>
+
+      </div>
+    </section>
+    <!-- END CONTACT -->
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo" aria-label="Back to top">
+            <span class="logo-icon">RV</span>
+            <span class="logo-text">Portfolio</span>
+          </a>
+          <p class="footer-tagline">
+            Aspiring MERN Stack Developer | Passionate about building modern,
+            responsive and impactful web experiences.
+          </p>
+          <!-- Social -->
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="footer-social-icon" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="Twitter">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:riturajv121@gmail.com" class="footer-social-icon" aria-label="Email">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-heading">Quick Links</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#home"      class="footer-link">Home</a></li>
+            <li><a href="#about"     class="footer-link">About Me</a></li>
+            <li><a href="#education" class="footer-link">Education</a></li>
+            <li><a href="#skills"    class="footer-link">Skills</a></li>
+            <li><a href="#projects"  class="footer-link">Projects</a></li>
+            <li><a href="#contact"   class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-heading">Expertise</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#skills" class="footer-link">Frontend Development</a></li>
+            <li><a href="#skills" class="footer-link">MERN Stack</a></li>
+            <li><a href="#skills" class="footer-link">Responsive Design</a></li>
+            <li><a href="#skills" class="footer-link">Python &amp; AI</a></li>
+            <li><a href="#projects" class="footer-link">Web Applications</a></li>
+            <li><a href="#contact" class="footer-link">Freelance Projects</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-contact-col">
+          <h4 class="footer-col-heading">Get In Touch</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:riturajv121@gmail.com">riturajv121@gmail.com</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>India 🇮🇳</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <span>Graphic Era Hill University</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">
+          &copy; 2026 <strong>Rituraj Verma</strong>. All Rights Reserved.
+          Made with <i class="fa-solid fa-heart footer-heart" aria-label="love"></i> using HTML &amp; CSS
+        </p>
+        <a href="#home" class="back-to-top" aria-label="Back to top of page" title="Back to top">
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+  </footer>
+  <!-- END FOOTER -->
+
+</body>
+</html>
